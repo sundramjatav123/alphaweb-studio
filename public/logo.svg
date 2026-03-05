@@ -1,0 +1,42 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#9333EA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer hexagon frame -->
+  <path
+    d="M100 10L175 55V145L100 190L25 145V55L100 10Z"
+    stroke="url(#logoGradient)"
+    stroke-width="8"
+    fill="none"
+  />
+  
+  <!-- Letter A with code style -->
+  <path
+    d="M100 60L130 140M70 140L100 60M80 110H120"
+    stroke="url(#logoGradient)"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Code brackets -->
+  <path
+    d="M50 80L40 100L50 120"
+    stroke="url(#logoGradient)"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M150 80L160 100L150 120"
+    stroke="url(#logoGradient)"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
